@@ -1,0 +1,21 @@
+name: Compilar e testar a locadora
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar com C++17 e conferir o recibo do menu
+        working-directory: TRAB_PROG2
+        shell: bash
+        env:
+          TERM: xterm
+        run: |
+          g++ -std=c++17 *.cpp -o "$RUNNER_TEMP/locadora"
+          ulimit -f 2048
+          printf '%s\n' 3 1 100000 '' '' DEF4321 01/10/2025 '' '' '' 4 1 1850 03/10/2025 1 '' 0 |
+            timeout 10s "$RUNNER_TEMP/locadora" > "$RUNNER_TEMP/recibo"
+          grep -Fq 'Valor total: R$525,' "$RUNNER_TEMP/recibo"
+          grep -Fq 'Pagamento realizado.' "$RUNNER_TEMP/recibo"

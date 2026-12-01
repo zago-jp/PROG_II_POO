@@ -34,3 +34,11 @@ O ponto de entrada é [`main.cpp`](TRAB_PROG2/main.cpp). As regras de operação
 Abra **6. Relatorios** e depois **5. Carros Disponiveis** para consultar os veículos que podem ser alugados. A placa `DEF4321` identifica o Toyota Corolla cadastrado no início da sessão. A opção **0** volta ao menu principal.
 
 O [cálculo do aluguel](TRAB_PROG2/registro_aluguel.cpp) considera o valor do carro, sua idade, a duração do aluguel e o nível de relacionamento do cliente. A [locadora](TRAB_PROG2/locadora.cpp) usa uma data de referência fixa em outubro de 2025.
+
+## Alugar e devolver um carro
+
+Em uma sessão nova, use o primeiro cliente de exemplo (ID `100000`, nível 5) e o Corolla de placa `DEF4321`. Pressione Enter nas pausas do menu.
+
+1. Escolha **3. Alugar Carro**, procure o cliente por **1. ID**, informe `100000`, a placa e a data de início `01/10/2025`. Anote o ID de aluguel exibido.
+2. Escolha **4. Devolver Carro**, informe o ID do aluguel, quilometragem `1850` e data de devolução `03/10/2025`.
+3. O recibo esperado é **R$ 525,00**. São duas diárias de R$ 350,00 e 25% de desconto pelo nível do cliente. O carro é de 2022 e a referência da aplicação é 2025. Escolha **1** para pagar e conferir a confirmação.
