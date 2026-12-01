@@ -28,3 +28,9 @@ Menu:
 ```
 
 O ponto de entrada é [`main.cpp`](TRAB_PROG2/main.cpp). As regras de operação estão na classe [`Locadora`](TRAB_PROG2/locadora.cpp), e as classes de domínio ficam na mesma pasta.
+
+## Experimentar com os dados de exemplo
+
+Abra **6. Relatorios** e depois **5. Carros Disponiveis** para consultar os veículos que podem ser alugados. A placa `DEF4321` identifica o Toyota Corolla cadastrado no início da sessão. A opção **0** volta ao menu principal.
+
+O [cálculo do aluguel](TRAB_PROG2/registro_aluguel.cpp) considera o valor do carro, sua idade, a duração do aluguel e o nível de relacionamento do cliente. A [locadora](TRAB_PROG2/locadora.cpp) usa uma data de referência fixa em outubro de 2025.
