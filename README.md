@@ -2,6 +2,12 @@
 
 Projeto da disciplina de Programação II para praticar orientação a objetos. A aplicação de console cadastra clientes e carros, registra aluguéis, processa devoluções e pagamentos e exibe relatórios.
 
+## Onde encontrar o código
+
+- [Menu do terminal](TRAB_PROG2/main.cpp)
+- [Operações de aluguel e devolução](TRAB_PROG2/locadora.cpp)
+- [Regras do recibo](TRAB_PROG2/registro_aluguel.cpp)
+
 ## Executar
 
 Com um compilador g++ no PATH, execute a partir da raiz:
